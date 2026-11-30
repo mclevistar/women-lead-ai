@@ -5,6 +5,14 @@ export type Resource = { href: string; label: string; title: string; description
 
 export const resources: Resource[] = [
   {
+    href: "/resources/referral-programmes",
+    image: "/resources/refprog-page-cover.jpg",
+    label: "Free · Guide",
+    title: "5 Companies That Pay You $200+ Per Referral",
+    description:
+      "Xero, Kit, ElevenLabs, Revolut Business and Deel, ranked by payout, with the link to apply to each, the small print and how to get your first sign-ups.",
+  },
+  {
     href: "/resources/ai-catch-up-checklist",
     image: "/resources/catchup-page-cover.jpg",
     label: "Free · Checklist",
