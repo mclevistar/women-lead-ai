@@ -5,6 +5,14 @@ export type Resource = { href: string; label: string; title: string; description
 
 export const resources: Resource[] = [
   {
+    href: "/resources/openbot-agents",
+    image: "/resources/openbot-page-cover.jpg",
+    label: "Free · Guide",
+    title: "OpenBot: 5 AI Agents to Set Up First",
+    description:
+      "Set up OpenBot, the free Grok Bot alternative that runs on your Claude or ChatGPT plan, plus 5 agents to set up straight away with the exact prompt for each.",
+  },
+  {
     href: "/resources/train-ai",
     image: "/resources/trainai-page-cover.jpg",
     label: "Free · Guide",
