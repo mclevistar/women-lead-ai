@@ -5,6 +5,14 @@ export type Resource = { href: string; label: string; title: string; description
 
 export const resources: Resource[] = [
   {
+    href: "/resources/train-ai",
+    image: "/resources/trainai-page-cover.jpg",
+    label: "Free · Guide",
+    title: "Get Paid to Train AI",
+    description:
+      "5 companies that pay you to teach their AI models, ranked D to S, from filming your chores to $142 an hour, with the link to apply to each.",
+  },
+  {
     href: "/resources/referral-programmes",
     image: "/resources/refprog-page-cover.jpg",
     label: "Free · Guide",
