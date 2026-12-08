@@ -1,10 +1,10 @@
 import { NextResponse } from "next/server";
 import { saveLead } from "@/lib/leads";
 
-// Only the newsletter (no tag) and the course waitlist belong in Buttondown.
-// Any other tag is a resource download, usually from a page loaded before
-// downloads moved to /api/lead, so it goes to Supabase instead.
-const BUTTONDOWN_TAGS = ["waitlist"];
+// Only the newsletter (no tag) belongs in Buttondown. Any tagged sign up (a resource
+// download or the course waitlist) goes to Supabase, usually from a page loaded
+// before those forms moved to /api/lead. The old "waitlist" tag came from the
+// bootcamp page, so it is saved as "bootcamp-waitlist".
 
 export async function POST(request: Request) {
   try {
@@ -15,8 +15,8 @@ export async function POST(request: Request) {
       return NextResponse.json({ error: "Email is required" }, { status: 400 });
     }
 
-    if (tag && !BUTTONDOWN_TAGS.includes(tag)) {
-      await saveLead(email, tag, utm);
+    if (tag) {
+      await saveLead(email, tag === "waitlist" ? "bootcamp-waitlist" : tag, utm);
       return NextResponse.json({ success: true });
     }
 

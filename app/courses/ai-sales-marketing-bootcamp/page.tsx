@@ -544,7 +544,7 @@ export default function AiSalesMarketingBootcampPage() {
                   <p className="text-[#232323] font-semibold mb-4" style={heading}>
                     Launching 1 December for ${BOOTCAMP_PRICE}. Join the waiting list and you&apos;ll be the first to know when doors open.
                   </p>
-                  <WaitlistForm />
+                  <WaitlistForm tag="bootcamp-waitlist" />
                 </div>
               )}
             </div>

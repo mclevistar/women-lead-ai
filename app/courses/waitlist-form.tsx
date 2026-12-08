@@ -1,8 +1,10 @@
 "use client";
 
 import { useState } from "react";
+import { storedUtm } from "@/lib/utm";
 
-export default function WaitlistForm() {
+// Waitlist sign ups are saved to the Supabase leads table, with `tag` as the resource.
+export default function WaitlistForm({ tag = "courses-waitlist" }: { tag?: string }) {
   const [email, setEmail] = useState("");
   const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
 
@@ -12,10 +14,10 @@ export default function WaitlistForm() {
 
     setStatus("loading");
     try {
-      const res = await fetch("/api/newsletter", {
+      const res = await fetch("/api/lead", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ email, tag: "waitlist" }),
+        body: JSON.stringify({ email, tag, utm: storedUtm() }),
       });
       if (res.ok) {
         setStatus("success");
