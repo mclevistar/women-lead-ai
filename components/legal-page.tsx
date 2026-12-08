@@ -7,12 +7,12 @@ export const COMPANY = {
 
 export const LAST_UPDATED = "29 October 2026";
 
-export default function LegalPage({ title, intro, children }: { title: string; intro: React.ReactNode; children: React.ReactNode }) {
+export default function LegalPage({ title, intro, children, updated = LAST_UPDATED }: { title: string; intro: React.ReactNode; children: React.ReactNode; updated?: string }) {
   return (
     <section className="py-24 md:py-32 px-6">
       <div className="max-w-3xl mx-auto">
         <h1 className="font-display text-4xl md:text-5xl font-bold text-foreground mb-4">{title}</h1>
-        <p className="text-sm text-muted-foreground mb-10">Last updated: {LAST_UPDATED}</p>
+        <p className="text-sm text-muted-foreground mb-10">Last updated: {updated}</p>
         <div className="text-lg leading-relaxed text-muted-foreground mb-12">{intro}</div>
         <div className="space-y-12">{children}</div>
       </div>
