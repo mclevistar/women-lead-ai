@@ -5,6 +5,14 @@ export type Resource = { href: string; label: string; title: string; description
 
 export const resources: Resource[] = [
   {
+    href: "/resources/claude-video-effects",
+    image: "/resources/effects-page-cover.jpg",
+    label: "Free · Starter kit",
+    title: "Claude Video Effects",
+    description:
+      "The /effects skill for Claude Code: turn one talking-head clip into a Piccadilly billboard, a Y2K camcorder tape, a Vox-style collage and iPhone glass widgets.",
+  },
+  {
     href: "/resources/old-money-photoshoot",
     image: "/resources/oldmoney-page-cover.jpg",
     label: "Free · Prompt pack",
