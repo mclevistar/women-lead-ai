@@ -5,6 +5,14 @@ export type Resource = { href: string; label: string; title: string; description
 
 export const resources: Resource[] = [
   {
+    href: "/resources/old-money-photoshoot",
+    image: "/resources/oldmoney-page-cover.jpg",
+    label: "Free · Prompt pack",
+    title: "The Old Money Photoshoot",
+    description:
+      "The AI prompts behind my mum's old money photoshoot: 6 looks, 2 fill-in-the-blank templates and 6 bonus scenes, so you can make one as a Christmas gift.",
+  },
+  {
     href: "/resources/openbot-agents",
     image: "/resources/openbot-page-cover.jpg",
     label: "Free · Guide",
