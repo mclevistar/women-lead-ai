@@ -32,7 +32,7 @@ export default function GlassSkinPrivacyPage() {
       <LegalSection title="What we collect">
         <ul>
           <li><strong>Your account.</strong> If you sign in with Google or Apple, we get your name and email address from them. If you choose &ldquo;Just look around first&rdquo;, you get a guest account with no name or email.</li>
-          <li><strong>Your quiz answers</strong>, such as your main skin concern, whether new products sting and how long a routine you want.</li>
+          <li><strong>Your quiz answers</strong>, such as your main skin concern, skin type, whether new products sting and how long a routine you want. Later the app may ask your age range and gender, and, only if you own a retinol, whether you are pregnant or breastfeeding. Every one of these has a &ldquo;Rather not say&rdquo; option.</li>
           <li><strong>Your shelf</strong>: the list of skincare products you own.</li>
           <li><strong>Shelf photos.</strong> When you snap your products, the photo is sent to our AI provider to read the labels. We keep the list of products it finds, not the photo.</li>
           <li><strong>Progress photos</strong> you choose to add each week, with the tags you pick (for example &ldquo;calmer&rdquo; or &ldquo;a bit dry&rdquo;).</li>
@@ -46,14 +46,14 @@ export default function GlassSkinPrivacyPage() {
 
       <LegalSection title="Skin details and photos">
         <p>
-          Information about your skin and photos of your face can reveal things about your health. We only use them to build your routine, show your progress and answer your questions, and only because you choose to share them with the app. You can delete any of it at any time. The app gives general skincare tips and is not medical advice: for anything worrying, please see a doctor or dermatologist.
+          Information about your skin, photos of your face and whether you are pregnant can reveal things about your health, which the law treats as special category data. We only use them to build your routine, show your progress and answer your questions, and only because you choose to share them with the app. You can delete any of it at any time. The app gives general skincare tips and is not medical advice: for anything worrying, please see a doctor or dermatologist.
         </p>
       </LegalSection>
 
       <LegalSection title="Why we use it">
         <ul>
           <li><strong>To run the app for you</strong> (making and saving your routine, streak, photos and chats). This is necessary to provide the service you asked for.</li>
-          <li><strong>With your consent</strong> for your skin details and photos, which you give by adding them. You can withdraw it by deleting them or your account.</li>
+          <li><strong>With your explicit consent</strong> for your skin details, pregnancy answer and photos, which you give by choosing to add them. You can withdraw it by deleting them or your account.</li>
           <li><strong>To keep the app safe and working</strong>, for example fixing errors and preventing abuse. This is in our legitimate interests.</li>
         </ul>
         <p>We never sell your data, use it for advertising, or use your photos to train AI models.</p>
