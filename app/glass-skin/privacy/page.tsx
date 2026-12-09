@@ -15,7 +15,7 @@ export default function GlassSkinPrivacyPage() {
   return (
     <LegalPage
       title="Glass Skin Privacy Policy"
-      updated="8 December 2026"
+      updated="9 December 2026"
       intro={
         <p>
           Glass Skin is a skincare routine app: a short quiz, a photo of your products, a morning and evening routine to tick off, weekly progress photos and an AI skin coach. This page explains what the app collects and why. The short version: your photos and routine are private to you, we never sell your data or show you ads, and you can delete everything from inside the app.
@@ -41,6 +41,12 @@ export default function GlassSkinPrivacyPage() {
         </ul>
         <p>
           We do not use advertising trackers or analytics SDKs in the app, and we do not access your camera roll beyond the photos you pick.
+        </p>
+      </LegalSection>
+
+      <LegalSection title="The waitlist">
+        <p>
+          If you join the waitlist on <a href="https://glassskin.app">glassskin.app</a>, we keep your email address, when you signed up and which link brought you there. We only use it to tell you when Glass Skin launches and to share big updates about the app. We never sell it or share it for anyone else&rsquo;s marketing. Every email has an unsubscribe link, or email {email} and we will delete your address. If you never download the app, we delete the list within 12 months of launch.
         </p>
       </LegalSection>
 
