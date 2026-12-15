@@ -5,6 +5,14 @@ export type Resource = { href: string; label: string; title: string; description
 
 export const resources: Resource[] = [
   {
+    href: "/resources/claude-widget-prompts",
+    image: "/resources/widgets-page-cover.jpg",
+    label: "Free · Prompt pack",
+    title: "3 + 7 Claude Widget Prompts",
+    description:
+      "The exact prompts for my habit tracker, skincare and tonight's dinner Home Screen widgets, how to add them to your iPhone, plus 7 more ideas.",
+  },
+  {
     href: "/resources/claude-video-effects",
     image: "/resources/effects-page-cover.jpg",
     label: "Free · Starter kit",

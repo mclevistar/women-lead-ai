@@ -22,6 +22,7 @@ const PAGES: { path: string; priority: number; changeFrequency: MetadataRoute.Si
   { path: "/resources/silicon-valley-through-time", priority: 0.6, changeFrequency: "monthly" },
   { path: "/resources/claude-video-effects", priority: 0.6, changeFrequency: "monthly" },
   { path: "/resources/old-money-photoshoot", priority: 0.6, changeFrequency: "monthly" },
+  { path: "/resources/claude-widget-prompts", priority: 0.6, changeFrequency: "monthly" },
   { path: "/resources/openbot-agents", priority: 0.6, changeFrequency: "monthly" },
   { path: "/resources/train-ai", priority: 0.6, changeFrequency: "monthly" },
   { path: "/resources/referral-programmes", priority: 0.6, changeFrequency: "monthly" },
