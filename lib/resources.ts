@@ -5,6 +5,14 @@ export type Resource = { href: string; label: string; title: string; description
 
 export const resources: Resource[] = [
   {
+    href: "/resources/giant-pigeon-prompts",
+    image: "/resources/pigeon-page-cover.jpg",
+    label: "Free · Prompt pack",
+    title: "The Giant Pigeon Reel: Every Prompt",
+    description:
+      "All 11 image and video prompts behind my AI reel of a giant pigeon stealing my MacBook in Trafalgar Square, made in CapCut Web with no filming.",
+  },
+  {
     href: "/resources/claude-widget-prompts",
     image: "/resources/widgets-page-cover.jpg",
     label: "Free · Prompt pack",
