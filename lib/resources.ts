@@ -5,6 +5,14 @@ export type Resource = { href: string; label: string; title: string; description
 
 export const resources: Resource[] = [
   {
+    href: "/resources/tokyo-through-time",
+    image: "/resources/tokyo-cover.jpg",
+    label: "Free · Prompt pack",
+    title: "Tokyo Through Time: the prompts",
+    description:
+      "Every prompt behind my 400+ years of Tokyo reel: character sheets, first frames and video prompts for 6 moments, plus when to use HappyWan and when Seedance.",
+  },
+  {
     href: "/resources/giant-pigeon-prompts",
     image: "/resources/pigeon-page-cover.jpg",
     label: "Free · Prompt pack",
