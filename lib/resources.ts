@@ -5,6 +5,14 @@ export type Resource = { href: string; label: string; title: string; description
 
 export const resources: Resource[] = [
   {
+    href: "/resources/30-day-ai-skills-plan",
+    image: "/resources/wef-plan-page-cover.jpg",
+    label: "Free · Guide",
+    title: "Your 30-Day AI Skills Plan",
+    description:
+      "The top skills from the WEF Future of Jobs report as one small step a day: map your week, build one AI system, track what it saves and prove it, with 10 prompts.",
+  },
+  {
     href: "/resources/tokyo-through-time",
     image: "/resources/tokyo-cover.jpg",
     label: "Free · Prompt pack",
