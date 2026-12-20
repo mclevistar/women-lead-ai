@@ -5,6 +5,14 @@ export type Resource = { href: string; label: string; title: string; description
 
 export const resources: Resource[] = [
   {
+    href: "/resources/anime-model-faceoff",
+    image: "/resources/anime-page-cover.jpg",
+    label: "Free · Guide",
+    title: "AI Anime Model Face-off: the guide",
+    description:
+      "Seedance 2.6 vs Kling vs Veo vs HappyWan on the same anime fight scene: every character sheet, start frame and video prompt, which model to use for what, and my scorecard.",
+  },
+  {
     href: "/resources/30-day-ai-skills-plan",
     image: "/resources/wef-plan-page-cover.jpg",
     label: "Free · Guide",
