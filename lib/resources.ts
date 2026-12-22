@@ -5,6 +5,14 @@ export type Resource = { href: string; label: string; title: string; description
 
 export const resources: Resource[] = [
   {
+    href: "/resources/claude-projects-template",
+    image: "/resources/projects-page-cover.jpg",
+    label: "Free · Template",
+    title: "Claude Projects: template and prompts",
+    description:
+      "The 5 part project instructions template, my own example, 9 prompts to copy and a set-up checklist for your first Claude Project.",
+  },
+  {
     href: "/resources/motion-graphics-repos",
     image: "/resources/motion-page-cover.jpg",
     label: "Free · Guide",
