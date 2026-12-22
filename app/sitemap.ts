@@ -23,6 +23,7 @@ const PAGES: { path: string; priority: number; changeFrequency: MetadataRoute.Si
   { path: "/resources/claude-video-effects", priority: 0.6, changeFrequency: "monthly" },
   { path: "/resources/old-money-photoshoot", priority: 0.6, changeFrequency: "monthly" },
   { path: "/resources/30-day-ai-skills-plan", priority: 0.6, changeFrequency: "monthly" },
+  { path: "/resources/motion-graphics-repos", priority: 0.6, changeFrequency: "monthly" },
   { path: "/resources/giant-pigeon-prompts", priority: 0.6, changeFrequency: "monthly" },
   { path: "/resources/claude-widget-prompts", priority: 0.6, changeFrequency: "monthly" },
   { path: "/resources/openbot-agents", priority: 0.6, changeFrequency: "monthly" },

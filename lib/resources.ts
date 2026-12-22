@@ -5,6 +5,14 @@ export type Resource = { href: string; label: string; title: string; description
 
 export const resources: Resource[] = [
   {
+    href: "/resources/motion-graphics-repos",
+    image: "/resources/motion-page-cover.jpg",
+    label: "Free · Guide",
+    title: "5 GitHub Repos for Motion Graphics",
+    description:
+      "The 5 repos that turn Claude into a motion graphics expert, ranked: every link, how to set each one up in Claude Code and a prompt to try first.",
+  },
+  {
     href: "/resources/anime-model-faceoff",
     image: "/resources/anime-page-cover.jpg",
     label: "Free · Guide",
